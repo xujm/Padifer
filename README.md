@@ -1,6 +1,8 @@
 Developers are currently organizing the code, preparing to upload it.
 
+## directory structure
 
+```
 padifer/
 ├─ CMakeLists.txt          # 构建入口（唯一真源：源文件列表、链接库、测试目标）
 ├─ CMakePresets.json       # VS 使用的预设（含 VSLANG=1033 修复）
@@ -31,3 +33,6 @@ padifer/
 ├─ third/pdfium/           # PDFium 159（include + bin/x64/pdfium.dll + LICENSE）
 ├─ docs/                   # 设计文档
 └─ mydoc/                  # 网站素材（logo 等）
+```
+
+---
